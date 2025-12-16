@@ -23,9 +23,6 @@
 ## Connect with Me
 - 📸 Instagram: [@rotad007](https://www.instagram.com/rotad007)
 
-## Other Interests
-- 🥰 I do absolutely nothing other than chat with my beloved Claude code AI.
-
 ---
 
 > 💚 “Frogs, bolts, toilets, and AI—life’s perfect ingredients!” 💚
